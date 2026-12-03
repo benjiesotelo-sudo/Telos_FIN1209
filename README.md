@@ -5,7 +5,7 @@ Taught by Benjamin C. Sotelo.
 
 ## The course
 
-Three units, 54 hours, elective. This semester covers Chapters 1 to 10 of the course text:
+Three units, 54 hours, elective. This semester covers Chapters 1 to 8 of the course text:
 Lim, M. (2016). *The Handbook of Technical Analysis*. John Wiley & Sons.
 
 Assessment weighting from the course booklet: class participation 20 percent, quizzes 30 percent, major examinations the balance.
@@ -20,7 +20,11 @@ Official delivery runs on Canvas; this repository is the preparation workspace.
 | `chapter-02/` | Chapter 2: both deck editions, the instructor's three page run card, the students' lecture notes, and the in-class checks |
 | `chapter-03/` | Chapter 3: the same set as Chapter 2 |
 | `chapter-04/` | Chapter 4: the lean deck, 79 slides with a picture beside every idea, in both editions, with the three page run card and the students' lecture notes. Its answer sheet and check audit are kept outside this repository |
-| `chapter-05/` | Chapter 5: the lean deck again, 138 slides for a chapter nearly twice as long, teaching edition only so far. No student edition, run card, lecture notes or answer sheet yet |
+| `chapter-05/` | Chapter 5: the lean deck again, 157 slides for a chapter nearly twice as long, in both editions. No run card or lecture notes |
+| `chapter-06/` | Chapter 6: 191 slides in the teaching edition and 153 in the student edition, with the run card and the students' lecture notes |
+| `chapter-07/` | Chapter 7: the teaching deck and the in-class activity. The book's figures are left out of the committed copy |
+| `chapter-08/` | Chapter 8: both deck editions and a run card for each of its two classes. The book's figures are left out of the committed copy |
+| `special-lecture/` | The special lecture on AI coding tools, Git and GitHub: three decks, each in both editions, and the prompts for the third |
 | `build/` | The scripts that generate all of them |
 
 The deck, the instructor's document and the lecture notes are three views of

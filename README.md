@@ -9,7 +9,7 @@
 <h3 align="center">Learn to read the market. One chart at a time.</h3>
 
 <p align="center">
-  <img src="docs/banner.svg" alt="FIN1209 Technical Analysis in Investment: eight chapters drawn as a rising price chart" width="100%">
+  <img src="docs/banner.jpg" alt="FIN1209 Technical Analysis in Investment: a painted classroom scene. The instructor points at a price chart with a head and shoulders, a breakout, Bollinger Bands and an oscillator while three students ask questions." width="100%">
 </p>
 
 ## What it is

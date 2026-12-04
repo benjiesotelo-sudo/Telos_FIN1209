@@ -1,27 +1,54 @@
-# FIN1209 - Technical Analysis in Investment
+<h1 align="center">FIN1209</h1>
 
-Course workspace for FIN1209, Institute of Accounts, Business and Finance, FEU Manila.
-Taught by Benjamin C. Sotelo.
+<p align="center">
+  <img alt="course" src="https://img.shields.io/badge/course-Technical%20Analysis%20in%20Investment-0b1b2b">
+  <img alt="chapters" src="https://img.shields.io/badge/chapters-8-f6c453">
+  <img alt="school" src="https://img.shields.io/badge/FEU%20Manila-IABF-3ddc97">
+</p>
+
+<h3 align="center">Learn to read the market. One chart at a time.</h3>
+
+<p align="center">
+  <img src="docs/banner.jpg" alt="FIN1209 Technical Analysis in Investment: a painted classroom scene. The instructor points at a price chart with a head and shoulders, a breakout, Bollinger Bands and an oscillator while three students ask questions." width="100%">
+</p>
+
+## What it is
+
+Prices leave tracks. This course teaches you to read them.
+
+FIN1209 is the technical analysis elective of the Institute of Accounts, Business and Finance at FEU Manila, taught by Benjamin C. Sotelo.
+This repository holds the course as it is actually taught: every chapter as a slide deck, with the notes and class materials that go with it.
+
+- **Students:** open a chapter folder and download the Student Edition deck. Where a chapter has lecture notes, read those to revise or to catch up.
+- **Teachers and the curious:** every deck is built by the scripts in `build/`, and `TEMPLATE.md` explains how a chapter is made.
+
+## The chapters
+
+| | Chapter | In the folder |
+|---|---|---|
+| 1 | [Introduction to the Art and Science of Technical Analysis](chapter-01/) | Both deck editions, lecture notes, teaching plan, in-class checks |
+| 2 | [Introduction to Dow Theory](chapter-02/) | Both deck editions, lecture notes, run card, in-class checks |
+| 3 | [Mechanics and Dynamics of Charting](chapter-03/) | Both deck editions, lecture notes, run card, in-class checks |
+| 4 | [Market Phase Analysis](chapter-04/) | Both deck editions, lecture notes, run card |
+| 5 | [Trend Analysis](chapter-05/) | Both deck editions |
+| 6 | [Volume and Open Interest](chapter-06/) | Both deck editions, lecture notes, run card |
+| 7 | [Bar Chart Analysis](chapter-07/) | Teaching deck, in-class activity |
+| 8 | [Window Oscillators and Overlay Indicators](chapter-08/) | Both deck editions, a run card for each of its two classes |
+| + | [Special lecture: AI coding tools, Git and GitHub](special-lecture/) | Three decks, each in both editions |
+
+A deck comes in up to two editions. The teaching edition has the in-class checks, the reveals and the speaker notes. The Student Edition is the same deck without them.
 
 ## The course
 
-Three units, 54 hours, elective. This semester covers Chapters 1 to 10 of the course text:
+Three units, 54 hours, elective. This semester covers Chapters 1 to 8 of the course text:
 Lim, M. (2016). *The Handbook of Technical Analysis*. John Wiley & Sons.
 
 Assessment weighting from the course booklet: class participation 20 percent, quizzes 30 percent, major examinations the balance.
 Official delivery runs on Canvas; this repository is the preparation workspace.
 
-## What is here
+## How a chapter is built
 
-| Path | What it is |
-|---|---|
-| `TEMPLATE.md` | How to build the next chapter. Read it first. |
-| `chapter-01/` | Chapter 1: both deck editions, the instructor's 26 page teaching plan, the students' lecture notes, and the in-class checks |
-| `chapter-02/` | Chapter 2: both deck editions, the instructor's three page run card, the students' lecture notes, and the in-class checks |
-| `chapter-03/` | Chapter 3: the same set as Chapter 2 |
-| `chapter-04/` | Chapter 4: the lean deck, 79 slides with a picture beside every idea, in both editions, with the three page run card and the students' lecture notes. Its answer sheet and check audit are kept outside this repository |
-| `chapter-05/` | Chapter 5: the lean deck again, 138 slides for a chapter nearly twice as long, teaching edition only so far. No student edition, run card, lecture notes or answer sheet yet |
-| `build/` | The scripts that generate all of them |
+`build/` holds the scripts that generate every deck and document. `TEMPLATE.md` is the guide to building the next chapter. Read it first.
 
 The deck, the instructor's document and the lecture notes are three views of
 one chapter, generated from the same content files. The lecture notes are what

@@ -27,6 +27,10 @@ soffice --headless --convert-to pdf --outdir ~ \
     ~/FIN1209-Chapter-07-with-figures-and-charts.pptx
 ```
 
+`FIN1209-Chapter-07-Student-Edition.pptx` is the same deck with every check,
+every reveal and the speaker notes removed, built with
+`build/build_chapter7.py --edition student`.
+
 The full deck is built only after the outline and the three sample ideas are
 approved. This scaffold includes the bearish and bullish key reversal sample,
 the exhaustion versus pin bar comparison, and a separate key reversal check
